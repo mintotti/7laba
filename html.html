@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Пункт 6: Метатеги (подобраны по Яндекс.Вордстат) -->
+    <title>Арт-пространство «Палитра» — творческие мастер-классы и курсы рисования</title>
+    <meta name="description" content="Творческое арт-пространство «Палитра»: мастер-классы по живописи, графике и дизайну, курсы рисования для взрослых и детей. Запись онлайн.">
+    <meta name="keywords" content="мастер-классы по рисованию, курсы живописи, школа рисования, арт-пространство, уроки рисования, творческие мастерские">
+    <meta name="author" content="Студент группы">
+
+    <!-- Пункт 5: Фавикон -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <!-- Пункт 3: Иконочный шрифт Font Awesome 6 (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Пункт 2: Палитра (CSS-переменные в style.css) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== ШАПКА (как на скетче Варианта 6: розовая полоса + лого + точки меню) ===== -->
+<header class="header" id="top">
+    <div class="container header__inner">
+        <a href="#top" class="logo" aria-label="Палитра — на главную">
+            <i class="fa-solid fa-palette" aria-hidden="true"></i>
+            <span>Палитра</span>
+        </a>
+
+        <nav class="nav" aria-label="Основная навигация">
+            <ul class="nav__list">
+                <li><a href="#about">О студии</a></li>
+                <li><a href="#directions">Направления</a></li>
+                <li><a href="#schedule">Расписание</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <!-- Точки-меню как на прототипе -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main>
+
+    <!-- ===== ВЕРХНИЙ БЛОК: картинка + текст (как на скетче) ===== -->
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__media">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80"
+                     alt="Художник рисует картину в мастерской" loading="eager">
+                <span class="hero__badge"><i class="fa-solid fa-star"></i> Более 1200 учеников</span>
+            </div>
+            <div class="hero__content">
+                <h1>Творческое арт-пространство «Палитра»</h1>
+                <p>Учимся рисовать с нуля в тёплой атмосфере. Живопись маслом, акварель, графика, цифровой дизайн — выберите направление по душе и приходите на первое занятие бесплатно.</p>
+                <div class="hero__actions">
+                    <a href="#schedule" class="btn btn--primary">
+                        <i class="fa-solid fa-calendar-check"></i> Выбрать мастер-класс
+                    </a>
+                    <a href="#about" class="btn btn--ghost">
+                        <i class="fa-solid fa-circle-info"></i> Узнать больше
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== СЕТКА 2×3 КАРТОЧЕК (как на скетче Варианта 6) ===== -->
+    <section class="directions" id="directions">
+        <div class="container">
+            <h2 class="section-title">Наши направления</h2>
+            <p class="section-subtitle">Шесть форматов занятий для любого уровня подготовки</p>
+
+            <div class="cards-grid">
+
+                <article class="card">
+                    <div class="card__icon"><i class="fa-solid fa-paintbrush"></i></div>
+                    <h3>Живопись маслом</h3>
+                    <p>Работа с цветом, светом и фактурой. Пишем натюрморты и пейзажи с нуля.</p>
+                    <span class="card__meta"><i class="fa-regular fa-clock"></i> 8 занятий</span>
+                </article>
+
+                <article class="card">
+                    <div class="card__icon"><i class="fa-solid fa-droplet"></i></div>
+                    <h3>Акварель</h3>
+                    <p>Прозрачные слои, заливки и лессировки. Лёгкий старт для новичков.</p>
+                    <span class="card__meta"><i class="fa-regular fa-clock"></i> 6 занятий</span>
+                </article>
+
+                <article class="card">
+                    <div class="card__icon"><i class="fa-solid fa-pen-nib"></i></div>
+                    <h3>Графика и скетчинг</h3>
+                    <p>Линия, штрих и композиция. Скетчбук-практика и быстрые зарисовки.</p>
+                    <span class="card__meta"><i class="fa-regular fa-clock"></i> 10 занятий</span>
+                </article>
+
+                <article class="card">
+                    <div class="card__icon"><i class="fa-solid fa-palette"></i></div>
+                    <h3>Цифровая живопись</h3>
+                    <p>Рисование на планшете: кисти, слои, цветокоррекция в Procreate.</p>
+                    <span class="card__meta"><i class="fa-regular fa-clock"></i> 8 занятий</span>
+                </article>
+
+                <article class="card">
+                    <div class="card__icon"><i class="fa-solid fa-child-reaching"></i></div>
+                    <h3>Детская студия</h3>
+                    <p>Развиваем воображение и мелкую моторику у детей от 5 до 12 лет.</p>
+                    <span class="card__meta"><i class="fa-regular fa-clock"></i> 12 занятий</span>
+                </article>
+
+                <article class="card">
+                    <div class="card__icon"><i class="fa-solid fa-users"></i></div>
+                    <h3>Мастер-классы</h3>
+                    <p>Разовые встречи на 2–3 часа: рисуем картину за один вечер в компании.</p>
+                    <span class="card__meta"><i class="fa-regular fa-clock"></i> 2–3 часа</span>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== О СТУДИИ ===== -->
+    <section class="about" id="about">
+        <div class="container about__inner">
+            <div class="about__text">
+                <h2 class="section-title section-title--left">О студии «Палитра»</h2>
+                <p>Мы открылись в 2018 году как небольшая мастерская для друзей. Сегодня «Палитра» — это светлое пространство в центре города, где каждый может взять кисть и не бояться испортить холст.</p>
+                <ul class="about__list">
+                    <li><i class="fa-solid fa-check"></i> Преподаватели — практикующие художники и дизайнеры</li>
+                    <li><i class="fa-solid fa-check"></i> Все материалы включены в стоимость занятий</li>
+                    <li><i class="fa-solid fa-check"></i> Группы до 8 человек — внимание каждому</li>
+                    <li><i class="fa-solid fa-check"></i> Первое пробное занятие — бесплатно</li>
+                </ul>
+            </div>
+            <div class="about__stats">
+                <div class="stat">
+                    <span class="stat__num">1200+</span>
+                    <span class="stat__label">выпускников</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__num">15</span>
+                    <span class="stat__label">преподавателей</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__num">7</span>
+                    <span class="stat__label">лет опыта</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__num">4.9</span>
+                    <span class="stat__label">средняя оценка</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== РАСПИСАНИЕ ===== -->
+    <section class="schedule" id="schedule">
+        <div class="container">
+            <h2 class="section-title">Ближайшие мастер-классы</h2>
+            <p class="section-subtitle">Выберите удобное время и присоединяйтесь</p>
+
+            <div class="schedule__grid">
+                <article class="event">
+                    <span class="event__date"><i class="fa-regular fa-calendar"></i> 24 декабря, 18:00</span>
+                    <h3>«Зимний закат» маслом</h3>
+                    <p>Пишем атмосферный пейзаж за один вечер. Уровень: с нуля.</p>
+                    <a href="#contacts" class="event__link">Записаться <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <article class="event">
+                    <span class="event__date"><i class="fa-regular fa-calendar"></i> 26 декабря, 12:00</span>
+                    <h3>Акварельный скетчбук</h3>
+                    <p>Быстрые зарисовки города и предметов. Для всех желающих.</p>
+                    <a href="#contacts" class="event__link">Записаться <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <article class="event">
+                    <span class="event__date"><i class="fa-regular fa-calendar"></i> 28 декабря, 16:00</span>
+                    <h3>Детский новогодний арт</h3>
+                    <p>Открытка и рисунок к празднику для детей 5–12 лет.</p>
+                    <a href="#contacts" class="event__link">Записаться <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== КОНТАКТЫ ===== -->
+    <section class="contacts" id="contacts">
+        <div class="container contacts__inner">
+            <div class="contacts__info">
+                <h2 class="section-title section-title--left">Как нас найти</h2>
+                <p><i class="fa-solid fa-location-dot"></i> г. Минск, ул. Творческая, 12, офис 3</p>
+                <p><i class="fa-solid fa-phone"></i> <a href="tel:+375291234567">+375 (29) 123-45-67</a></p>
+                <p><i class="fa-solid fa-envelope"></i> <a href="mailto:hello@palitra.art">hello@palitra.art</a></p>
+                <p><i class="fa-regular fa-clock"></i> Ежедневно с 10:00 до 21:00</p>
+            </div>
+
+            <form class="contacts__form" id="contactForm" novalidate>
+                <h3>Записаться на занятие</h3>
+                <label for="name">Ваше имя</label>
+                <input type="text" id="name" name="name" placeholder="Анна" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="anna@example.com" required>
+
+                <label for="direction">Направление</label>
+                <select id="direction" name="direction">
+                    <option>Живопись маслом</option>
+                    <option>Акварель</option>
+                    <option>Графика и скетчинг</option>
+                    <option>Цифровая живопись</option>
+                    <option>Детская студия</option>
+                    <option>Мастер-класс</option>
+                </select>
+
+                <button type="submit" class="btn btn--primary">
+                    <i class="fa-solid fa-paper-plane"></i> Отправить заявку
+                </button>
+                <p class="form-status" id="formStatus" role="status"></p>
+            </form>
+        </div>
+    </section>
+
+</main>
+
+<!-- ===== ПОДВАЛ (розовый, как на скетче) ===== -->
+<footer class="footer">
+    <div class="container footer__inner">
+        <div class="footer__col">
+            <h4><i class="fa-solid fa-palette"></i> Палитра</h4>
+            <p>Творческое пространство для тех, кто хочет рисовать.</p>
+        </div>
+
+        <div class="footer__col">
+            <h4>Разделы</h4>
+            <ul>
+                <li><a href="#about">О студии</a></li>
+                <li><a href="#directions">Направления</a></li>
+                <li><a href="#schedule">Расписание</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </div>
+
+        <div class="footer__col">
+            <h4>Соцсети</h4>
+            <ul class="socials">
+                <li><a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i> Telegram</a></li>
+                <li><a href="#" aria-label="VK"><i class="fa-brands fa-vk"></i> VK</a></li>
+                <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer__bottom">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Арт-пространство «Палитра». Все права защищены.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Пункт 3: JS-подключение -->
+<script src="script.js"></script>
+</body>
+</html>
